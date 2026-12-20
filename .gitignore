@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Виртуальные окружения
+.venv/
+venv/
+env/
+
+# Переменные окружения (секреты)
+.env
+.env.*
+!.env.example
+
+# Node.js / мини-апп
+node_modules/
+dist/
+build/
+
+# IDE и ОС
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
